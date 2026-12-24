@@ -1,3 +1,3 @@
-FROM docker.n8n.io/n8nio/n8n:3.8.0
+FROM docker.n8n.io/n8nio/n8n:3.8.2
 
 USER node
